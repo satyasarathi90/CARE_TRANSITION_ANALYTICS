@@ -1,0 +1,17 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# Streamlit
+.streamlit/
+
+# Data uploads
+data/_uploaded_dataset.csv
+
+# OS
+.DS_Store
+Thumbs.db
+
